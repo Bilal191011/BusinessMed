@@ -68,8 +68,4 @@ Surgeons and facilities worldwide choose **BusinessMed Instruments** for precisi
 - [Surgery Sets](https://businessmedinstruments.com/surgery-sets/)  
 - [Instruments by Procedure](https://businessmedinstruments.com/instruments-by-procedure/)  
 
----
-
-### 📑 Meta Description (SEO)  
-BusinessMed Instruments – Certified supplier of surgical, dental & plastic surgery instruments. Worldwide shipping with ISO, CE & FDA approval.  
 
