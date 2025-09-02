@@ -114,8 +114,3 @@ Yes, we deliver globally with FedEx, DHL, and UPS.
 
 **Q5: Do instruments come with a warranty?**  
 Yes, all carry a **lifetime warranty against manufacturing defects**.  
-
----
-
-### 📑 Meta Description (SEO)  
-BusinessMed Instruments – Certified supplier of precision plastic surgery instruments including chisels, rasps, forceps & retractors. Global delivery in 12–15 days.  
